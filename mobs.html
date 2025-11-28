@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> 
+    <meta charset="utf-8">
+    <title>MOBS MINECRAFT</title>
+    <style>
+        body {
+            background-image: url(img/fno.jpg);
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            padding: 40;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .menu-btn {
+    width: 70px;       
+    height: 70px;
+    cursor: pointer;
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 3000;
+    object-fit: cover;
+    border-radius: 0px; 
+    border: none;       
+}
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85); 
+    padding-top: 80px;
+    transition: 0.3s;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+}
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+}
+.side-menu li {
+    margin: 20px 0;
+}
+.side-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 20px;
+    display: block;
+}
+.side-menu a:hover {
+    background: #333;
+}
+.side-menu.active {
+    left: 0;
+}
+
+.cartas-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.carta {
+    width: 260px;
+    background: linear-gradient(180deg, #000000, #ffffff);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    border: 4px solid #000000;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    transition: transform .2s ease;
+}
+
+.carta:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGEN DEL MOB */
+.mob-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* TÍTULO */
+.carta h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    margin: 10px 0;
+    color: #000;
+}
+
+/* DESCRIPCIÓN */
+.carta p {
+    font-size: 15px;
+    color: #222;
+}
+    </style>
+</head>
+<body>
+    <img src="img/but.jpeg" id="btn-menu" alt="Abrir menú" class="menu-btn">
+        <nav id="side-menu" class="side-menu">
+    <ul>
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="#">MOBS</a></li>
+        <li><a href="descargar.html">DESCARGAR</a></li>
+    </ul>
+    </nav>
+    <div class="cartas-container">
+    <div class="carta">
+        <img src="img/Zombie.jpeg" class="mob-img">
+        <h2>ZOMBIE</h2>
+        <p>Hostil · Aparece de noche · Se quema con el sol.</p>
+    </div>
+    <div class="carta">
+        <img src="img/Creeper.jpeg" class="mob-img">
+        <h2>CREEPER</h2>
+        <p>Explosivo · Silencioso · Muy peligroso para construcciones.</p>
+    </div>
+    <div class="carta">
+        <img src="img/enderman.jpeg" class="mob-img">
+        <h2>ENDERMAN</h2>
+        <p>Neutral · Teletransportación · Se enoja si lo miras.</p>
+    </div>
+    <div class="carta">
+        <img src="img/esqueleto.jpeg" class="mob-img">
+        <h2>ESQUELETO</h2>
+        <p>Preciso · Ataca a distancia · Vulnerable al sol.</p>
+    </div>
+        <div class="carta">
+        <img src="img/ARAÑA.jpeg" class="mob-img">
+        <h2>ARAÑA</h2>
+        <p>Ágil · Trepa paredes · Ataca de noche..</p>
+    </div>
+    <div class="carta">
+        <img src="img/SLIME.jpeg" class="mob-img">
+        <h2>SLIME</h2>
+        <p>Se divide · Resistente · Salta y sorprende.</p>
+    </div>
+    <div class="carta">
+        <img src="img/PHANTOM.jpeg" class="mob-img">
+        <h2>PHANTOM</h2>
+        <p>Vuela · Persistente · Ataca a jugadores que no duermen.</p>
+    </div>
+    <div class="carta">
+        <img src="img/GUARDIAN.jpeg" class="mob-img">
+        <h2>GUARDIAN</h2>
+        <p>Acuático · Lanza rayos · Protege monumentos.</p>
+    </div>
+        <div class="carta">
+        <img src="img/dragon.jpeg" class="mob-img">
+        <h2>DRAGON</h2>
+        <p>Gigante · Final del End · Muy difícil de vencer..</p>
+    </div>
+    <div class="carta">
+        <img src="img/Blaze.jpeg" class="mob-img">
+        <h2>BLAZE</h2>
+        <p>Incandescente · Lanza fuego · Peligroso en el Nether..</p>
+    </div>
+    <div class="carta">
+        <img src="img/Wither.jpeg" class="mob-img">
+        <h2>WITHER</h2>
+        <p>Invocado · Destructivo · Mata todo a su paso.</p>
+    </div>
+    <div class="carta">
+        <img src="img/WARDEN.jpeg" class="mob-img">
+        <h2>WARDEN</h2>
+        <p>Ciego · Extremadamente fuerte · Detecta vibraciones y sonidos · Muy peligroso incluso para jugadores equipados.</p>
+    </div>
+        <div class="carta">
+        <img src="img/perro.jpeg" class="mob-img">
+        <h2>perro</h2>
+        <p>Fiel · Se puede domesticar · Defiende al jugador.</p>
+    </div>
+    <div class="carta">
+        <img src="img/CERDO.jpeg" class="mob-img">
+        <h2>CERDO</h2>
+        <p>Tranquilo · Se puede montar · Da carne.</p>
+    </div>
+    <div class="carta">
+        <img src="img/OVEJA.jpeg" class="mob-img">
+        <h2>OVEJA</h2>
+        <p>Lana útil · Pacífica · Se reproduce fácilmente.</p>
+    </div>
+    <div class="carta">
+        <img src="img/VACA.jpeg" class="mob-img">
+        <h2>VACA</h2>
+        <p>Pacífica · Da leche · Fuente de recursos.</p>
+    </div>
+        <div class="carta">
+        <img src="img/POLLO.jpeg" class="mob-img">
+        <h2>POLLO</h2>
+        <p>Pequeño · Pone huevos · Esquivo</p>
+    </div>
+    <div class="carta">
+        <img src="img/OSO.jpeg" class="mob-img">
+        <h2>OSO POLAR</h2>
+        <p>Fuerte · Pasivo salvo con crías · Habita biomas fríos</p>
+    </div>
+</div>
+    <script src="js.js"></script>
+</body>
+</html>

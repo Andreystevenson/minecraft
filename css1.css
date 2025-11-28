@@ -1,0 +1,236 @@
+/*  HEADER  */
+header {
+    background-image: url(img/hm.png);
+    background-size: cover;
+    background-position: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 55px 20px; 
+    z-index: 1000;
+    position: fixed;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;  
+    border: none;        
+}
+/* Título */
+h1 {
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Press Start 2P', cursive;
+    letter-spacing: 5px;
+    color: white;
+    margin: 0;
+}
+/*  BODY  */
+body {
+    margin: 0;
+    background-image: url(img/hm2.png);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    padding-top: 150px; 
+    color: white;
+}
+/*  MENÚ LATERAL */
+.menu-btn {
+    width: 70px;       
+    height: 70px;
+    cursor: pointer;
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 3000;
+    object-fit: cover;
+    border-radius: 0px; 
+    border: none;       
+}
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85); 
+    padding-top: 80px;
+    transition: 0.3s;
+    z-index: 1000;
+    backdrop-filter: blur(4px); 
+}
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+}
+.side-menu li {
+    margin: 20px 0;
+}
+.side-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 20px;
+    display: block;
+}
+.side-menu a:hover {
+    background: #333;
+}
+.side-menu.active {
+    left: 0;
+}
+
+.contenedor-texto {
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: 12px;
+    padding: 20px;
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    backdrop-filter: blur(4px);
+}
+.contenedor-texto h2 {
+    text-align: center;
+    margin-top: 0;
+    font-family: 'Press Start 2P', cursive;
+}
+.contenedor-texto p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+iframe {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.columnas {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.columna {
+    background: rgba(0, 0, 0, 0.65);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(4px);
+    text-align: center;
+}
+.columna h3 {
+    font-family: 'Press Start 2P', cursive;
+    margin-bottom: 10px;
+    color: #fff;
+}
+.columna h2 {
+    font-family: 'Press Start 2P', cursive;
+    margin-bottom: 10px;
+    color: #00b9fc;
+}
+.columna p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ddd;
+}
+.contenedor-biomas {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    color: #fff;
+    padding: 12px;
+}
+
+
+.contenedor-biomas > h2 {
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+    margin: 0 0 18px 0;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+.biomas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px; 
+}
+
+/* Tarjeta individual de bioma */
+.bioma {
+    background: rgba(0,0,0,0.55);
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.bioma h3 {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Texto del bioma */
+.bioma p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+
+.bioma img {
+    width: 100%;
+    max-height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    border: none;            
+    outline: none;
+    -webkit-user-drag: none; 
+    user-select: none;       
+    transition: none !important; 
+    transform: none !important;  
+    filter: none !important;     
+}
+
+.bioma img:hover,
+.bioma img:active,
+.bioma img:focus {
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+}
+
+.bioma:hover {
+    transform: none !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45); 
+}
+.contenedor-biomas + .otro-contenido {
+    margin-top: 18px;
+}
+
+/* Ajustes responsivos pequeños */
+@media (max-width: 520px) {
+    .bioma img {
+    max-height: 120px;
+    }
+    .contenedor-biomas {
+    padding: 10px;
+    }
+}
